@@ -1,0 +1,126 @@
+﻿<div class="container-fluid">
+    <h4 class="mb-4">Dashboard</h4>
+
+    <div class="row g-3">
+        <div class="col-md-3">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <small class="text-muted">Total Meetings</small>
+                    <h3 class="fw-bold mt-2">15</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <small class="text-muted">Upcoming</small>
+                    <h3 class="fw-bold mt-2">0</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <small class="text-muted">Completed</small>
+                    <h3 class="fw-bold mt-2">10</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <small class="text-muted">Cancelled</small>
+                    <h3 class="fw-bold mt-2">5</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row g-3">
+
+        <!-- Meetings -->
+        <div class="col-md-4">
+           
+                <div class="card shadow-sm position-relative overflow-hidden">
+                    <div class="bg-primary position-absolute top-0 start-0 w-100" style="height:4px;"></div>
+                    <div class="card-body pt-4">
+                        
+                        <h5 class="fw-bold mt-2">Meetings</h5>
+                       <a class="btn btn-primary" asp-action="MeetingsList" asp-controller="Meetings">View Meetings List</a>
+                    </div>
+                </div>
+           
+        </div>
+
+        <!-- Meeting Types -->
+        <div class="col-md-4">
+         
+                <div class="card shadow-sm position-relative overflow-hidden">
+                    <div class="bg-primary position-absolute top-0 start-0 w-100" style="height:4px;"></div>
+                    <div class="card-body pt-4">
+                        
+                        <h5 class="fw-bold mt-2">Meeting Types</h5>
+                       
+                        <a class="btn btn-primary" asp-action="MeetingTypeList" asp-controller="MeetingType">View Meetings Types List</a>
+                    </div>
+                </div>
+            
+        </div>
+
+        <!-- Departments -->
+        <div class="col-md-4">          
+                <div class="card shadow-sm position-relative overflow-hidden">
+                    <div class="bg-primary position-absolute top-0 start-0 w-100" style="height:4px;"></div>
+                    <div class="card-body pt-4">   
+                        <h5 class="fw-bold mt-2">Departments</h5>
+                        <a class="btn btn-primary" asp-action="DepartmentList" asp-controller="Department">View Department List</a>
+
+                    </div>
+                </div>
+           
+        </div>
+
+        <!-- Venues -->
+        <div class="col-md-4">
+           
+                <div class="card shadow-sm position-relative overflow-hidden">
+                    <div class="bg-primary position-absolute top-0 start-0 w-100" style="height:4px;"></div>
+                    <div class="card-body pt-4">
+                       
+                        <h5 class="fw-bold mt-2">Venues</h5>
+                        <a class="btn btn-primary" asp-action="MeetingVenueList" asp-controller="MeetingVenue">View Meetings Venue List</a>
+                    </div>
+                </div>
+         
+        </div>
+
+        <!-- Staff -->
+        <div class="col-md-4">
+          
+                <div class="card shadow-sm position-relative overflow-hidden">
+                    <div class="bg-primary position-absolute top-0 start-0 w-100" style="height:4px;"></div>
+                    <div class="card-body pt-4">
+                  
+                        <h5 class="fw-bold mt-2">Staff</h5>
+                        <a class="btn btn-primary" asp-action="StaffList" asp-controller="Staff">View Staff List</a>
+                    </div>
+                </div>
+            
+        </div>
+
+        <!-- Meeting Members -->
+        <div class="col-md-4">
+         
+                <div class="card shadow-sm position-relative overflow-hidden">
+                    <div class="bg-primary position-absolute top-0 start-0 w-100" style="height:4px;"></div>
+                    <div class="card-body pt-4">
+                        <h5 class="fw-bold mt-2">Meeting Members</h5>
+                    <a class="btn btn-primary" asp-action="MeetingMembersList" asp-controller="MeetingMembers">View Meetings Members List</a>
+                    </div>
+                </div>
+           
+        </div>
+
+    </div>

@@ -1,0 +1,47 @@
+﻿@model MOM.Models.MeetingMemberModal
+
+
+<div class="card">
+    <div class="card-header bg-primary text-white d-flex align-items-center">
+        <i class="bi bi-person-check me-2"></i>
+        <span>Meeting Members</span>
+    </div>
+
+    <div class="card-body mt-3">
+        <form asp-action="Save" method="post">
+
+            <!-- Is Present -->
+            <div class="row mb-3">
+                <label class="col-sm-3 col-form-label" asp-for="IsPresent">Is Present</label>
+                <div class="col-sm-9">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="isPresent" value="false" asp-for="IsPresent">
+                        <label class="form-check-label" asp-for="IsPresent">Yes</label>
+                        <span asp-validation-for="IsPresent" class="text-danger"></span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Remarks -->
+            <div class="row mb-4">
+                <label class="col-sm-3 col-form-label">Remarks</label>
+                <div class="col-sm-9">
+                    <textarea class="form-control" rows="2"
+                              placeholder="Enter remarks"></textarea>
+                </div>
+            </div>
+            <!-- Buttons -->
+            <div class="text-center">
+                <button class="btn btn-primary me-2" type="submit">
+
+                    <i class="bi bi-save"></i> Save
+                </button>
+                <a type="reset" class="btn btn-secondary" asp-action="MeetingMembersList" asp-controller="MeetingMembers">
+                    Cancel
+                </a>
+            </div>
+
+        </form>
+    </div>
+</div>

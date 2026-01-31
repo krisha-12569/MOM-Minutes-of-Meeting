@@ -1,0 +1,35 @@
+﻿@model MOM.Models.MeetingTypeModal
+
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <i class="bi bi-tags me-2"></i> Meeting Type
+    </div>
+
+    <div class="card-body mt-3">
+            <form asp-action ="Save" method="post">
+            <div class="row mb-3">
+                <label class="col-sm-3 col-form-label" asp-for="MeetingTypeName"></label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" placeholder="Enter meeting type" asp-for="MeetingTypeName">
+                     <span asp-validation-for="MeetingTypeName" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <label class="col-sm-3 col-form-label" asp-for="Remarks">Remarks</label>
+                <div class="col-sm-9">
+                    <textarea class="form-control" rows="2" placeholder="Enter Remarks" asp-for="Remarks"></textarea>
+                     <span asp-validation-for="Remarks" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button class="btn btn-primary me-2" type="submit">
+                    <i class="bi bi-save me-1"></i>Save
+                </button>
+                <a class="btn btn-secondary" asp-action="MeetingTypeList" asp-controller="MeetingType">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,28 @@
+﻿@model MOM.Models.MeetingVenueModal
+
+
+
+<div class="card align-center">
+    <div class="card-header bg-primary text-white">
+        <i class="bi bi-geo-alt me-2"></i> Meeting Venue
+    </div>
+
+    <div class="card-body mt-3">
+        <form asp-action="Save" method="post">
+            <div class="row mb-4">
+                <label class="col-sm-3 col-form-label" asp-for="MeetingVenueName"></label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" placeholder="Enter venue name" asp-for="MeetingVenueName">
+                    <span asp-validation-for="MeetingVenueName" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button class="btn btn-primary me-2" type="submit">
+                    <i class="bi bi-save me-1"></i>Save
+                </button>
+                <a class="btn btn-secondary" asp-action="MeetingVenueList" asp-controller="MeetingVenue">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,76 @@
+﻿@model MOM.Models.DepartmentModal
+
+<header id="header" class="header fixed-top d-flex align-items-center">
+
+    <div class="d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+            <img src="~/assets/img/logo.png" alt="">
+            <span class="d-none d-lg-block">MOM</span>
+        </a>
+        <i class="bi bi-list toggle-sidebar-btn"></i>
+    </div>
+
+
+    <div class="search-bar">
+        <form class="search-form d-flex align-items-center" method="POST" action="#">
+            <input type="text" name="query" placeholder="Search" title="Enter search keyword">
+            <button type="submit" title="Search"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+
+    <nav class="header-nav ms-auto">
+        <ul class="d-flex align-items-center">
+
+            <li class="nav-item d-block d-lg-none">
+                <a class="nav-link nav-icon search-bar-toggle " href="#">
+                    <i class="bi bi-search"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<div class="container mt-4">
+    <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">
+                <i class="bi bi-geo-alt-fill me-2"></i>
+                Department Details
+            </h5>
+        </div>
+
+        <div class="card-body">
+            <form class="needs-validation" asp-action="Save"method="post">
+                
+               
+                <div class="row mb-3 mt-3">
+                    <label for="departmentname" class="col-sm-3 col-form-label fw-semibold" asp-for="DepartmentName">     
+                    </label>
+                   
+                    <div class="col-sm-9">
+                        <input asp-for="DepartmentName" class="form-control" />
+                        <span asp-validation-for="DepartmentName" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="text-center">
+                    <button class="btn btn-primary px-4" type="submit">
+                        <i class="bi bi-save me-1"></i> Save
+                    </button>
+                    <a class="btn btn-outline-secondary px-4 ms-2" asp-action="DepartmentList" asp-controller="Department">
+                        Cancel
+                    </a>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- BOOTSTRAP 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

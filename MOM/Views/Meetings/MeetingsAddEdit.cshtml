@@ -1,0 +1,66 @@
+﻿@model MOM.Models.MeetingsModal
+
+<form asp-action="Save" method="post">
+<div class="card">
+    <div class="card-header bg-primary text-white d-flex align-items-center">
+        <i class="bi bi-calendar-event me-2"></i>
+        <h5 class="mb-0">Meeting Details</h5>
+    </div>
+
+    <div class="card-body mt-3">
+        <div class="row mb-3">
+            <label class="col-sm-3 col-form-label" asp-for="MeetingDate"> </label>
+            <div class="col-sm-9">
+                    <input type="datetime-local" class="form-control" asp-for="MeetingDate">
+                    <span asp-validation-for="MeetingDate" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label class="col-sm-3 col-form-label" asp-for="MeetingDescription"></label>
+            <div class="col-sm-9">
+                    <textarea class="form-control" rows="3" placeholder="Enter meeting description" asp-for="MeetingDescription"></textarea>
+                    <span asp-validation-for="MeetingDescription" class="text-danger"></span>   
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label class="col-sm-3 col-form-label"asp-for="DocumentPath"></label>
+            <div class="col-sm-9">
+                    <input type="file" class="form-control" asp-for="DocumentPath">
+                    <span asp-validation-for="DocumentPath" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label class="col-sm-3 col-form-label" asp-for="IsCancelled"></label>
+            <div class="col-sm-9">
+                    <input type="checkbox" class="form-check-input" >
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label class="col-sm-3 col-form-label" asp-for="CancellationDateTime"></label>
+            <div class="col-sm-9">
+                    <input type="datetime-local" class="form-control" asp-for="CancellationDateTime">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label class="col-sm-3 col-form-label" asp-for="CancellationReason"></label>
+            <div class="col-sm-9">
+                    <textarea class="form-control" rows="2" placeholder="Enter Cancellation Reason" asp-for="CancellationReason"> </textarea>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <button class="btn btn-primary me-2" type="submit">
+                <i class="bi bi-check-circle"></i> Save
+            </button>
+            <a class="btn btn-outline-secondary" asp-action="MeetingsList" asp-controller="Meetings">
+                Cancel
+            </a>
+        </div>
+    </div>
+</div>
+</form>
